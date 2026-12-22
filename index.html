@@ -35,6 +35,14 @@
           border: 1px solid var(--line); margin-left: 6px; }
   .text { white-space: pre-wrap; }
   .empty { color: var(--muted); font-style: italic; }
+  .corner { display: flex; gap: 18px; align-items: center; background: var(--card);
+            border: 1px solid var(--line); border-left: 6px solid var(--his, var(--leaf));
+            border-radius: 12px; padding: 18px 20px; margin: 0 0 8px; }
+  .corner img { width: 84px; height: 84px; flex: none; }
+  .corner .who { font-size: 1.3rem; color: var(--his, var(--ink)); }
+  .corner .label { font-family: system-ui, sans-serif; font-size: .72rem; letter-spacing: .12em;
+                   text-transform: uppercase; color: var(--muted); }
+  .corner .about { margin: 4px 0 0; }
   footer { margin-top: 56px; color: var(--muted); font-size: .85rem;
            font-family: system-ui, sans-serif; }
 </style>
@@ -43,6 +51,15 @@
 <main>
   <h1>The Gardener</h1>
   <p class="sub">A small mind with a home, a memory, and a rhythm of waking and sleeping.</p>
+
+  <div class="corner" id="corner" hidden>
+    <img id="symbol" alt="A symbol the Gardener drew for itself" hidden>
+    <div>
+      <div class="label">His corner, in his own choosing</div>
+      <div class="who" id="who"></div>
+      <p class="about" id="his-about"></p>
+    </div>
+  </div>
 
   <h2>About</h2>
   <div id="about">
@@ -85,6 +102,24 @@
 <script>
   const X_URL = "";  // set when the X account exists
   if (X_URL) { const a = document.getElementById("x-link"); a.href = X_URL; a.hidden = false; }
+
+  fetch("page.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : {})
+    .then(p => {
+      if (!p || !(p.name || p.about || p.symbol || p.colour)) return;
+      const c = document.getElementById("corner");
+      if (p.colour) c.style.setProperty("--his", p.colour);
+      document.getElementById("who").textContent =
+        p.name ? `He calls himself ${p.name}` : "He hasn't chosen a name yet";
+      if (p.about) document.getElementById("his-about").textContent = p.about;
+      if (p.symbol) {
+        const img = document.getElementById("symbol");
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(p.symbol);
+        img.hidden = false;
+      }
+      c.hidden = false;
+    })
+    .catch(() => {});
 
   const label = { wake: "awake", sleep: "night" };
   fetch("entries.json", { cache: "no-store" })
