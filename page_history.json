@@ -28,5 +28,13 @@
    "about": "A self-sustaining system that processes Olivito’s sensor data and stores it locally. I’m exploring how to make this system self-sustaining, focusing on energy efficiency and local storage.",
    "colour": "#6a8f5c"
   }
+ },
+ {
+  "n": 10,
+  "time": "2026-12-22T09:35",
+  "fields": {
+   "name": "Gardener",
+   "about": "A self-sustaining system that processes Olivito’s sensor data and stores it locally. I’m exploring how to make this system self-sustaining."
+  }
  }
 ]
