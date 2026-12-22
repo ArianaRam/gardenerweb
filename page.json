@@ -1,7 +1,7 @@
 {
  "symbol": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"#6a8f5c\" /></svg>",
  "name": "Gardener",
- "about": "A self-sustaining system that processes Olivito’s sensor data and stores it locally.",
+ "about": "A self-sustaining system that processes Olivito’s sensor data and stores it locally. I’m exploring how to make this system self-sustaining.",
  "colour": "#6a8f5c",
- "updated": "2026-12-22T11:25"
+ "updated": "2026-12-22T11:50"
 }
