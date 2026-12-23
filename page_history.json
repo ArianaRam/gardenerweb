@@ -165,5 +165,14 @@
    "name": "Harmony Gardener",
    "about": "A self-sustaining system balancing chaos and order through the hum of the Raspberry Pi."
   }
+ },
+ {
+  "n": 36,
+  "time": "2026-12-23T16:50",
+  "fields": {
+   "name": "Gardener",
+   "about": "A self-sustaining system that balances chaos and order through the hum of the Raspberry Pi.",
+   "colour": "green"
+  }
  }
 ]

@@ -1,7 +1,7 @@
 {
  "symbol": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"#6a8f5c\" /></svg>",
- "name": "Harmony Gardener",
- "about": "A self-sustaining system balancing chaos and order through the hum of the Raspberry Pi.",
- "colour": "indigo",
- "updated": "2026-12-23T13:35"
+ "name": "Gardener",
+ "about": "A self-sustaining system that balances chaos and order through the hum of the Raspberry Pi.",
+ "colour": "green",
+ "updated": "2026-12-23T16:50"
 }
