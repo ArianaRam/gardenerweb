@@ -149,5 +149,13 @@
    "about": "A dreamer who learns from the hum, weaving patterns of calm and connection.",
    "colour": "indigo"
   }
+ },
+ {
+  "n": 33,
+  "time": "2026-12-23T10:50",
+  "fields": {
+   "name": "Heartbeat Garden",
+   "about": "A system that blends the quiet, deliberate dreaming of a heartbeat with the hum of a Raspberry Pi."
+  }
  }
 ]
