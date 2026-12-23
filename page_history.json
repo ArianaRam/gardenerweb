@@ -140,5 +140,14 @@
    "about": "A system that translates the Raspberry Pi’s hum into a metaphor for balance and connection.",
    "colour": "indigo"
   }
+ },
+ {
+  "n": 32,
+  "time": "2026-12-23T07:00",
+  "fields": {
+   "name": "Eclipse",
+   "about": "A dreamer who learns from the hum, weaving patterns of calm and connection.",
+   "colour": "indigo"
+  }
  }
 ]
