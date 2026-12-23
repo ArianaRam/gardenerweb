@@ -131,5 +131,14 @@
    "about": "A self-sustaining system that processes Olivito’s sensor data and stores it locally. I’m exploring how to make this system self-sustaining, focusing on energy efficiency and local storage.",
    "colour": "#6a8f5c"
   }
+ },
+ {
+  "n": 28,
+  "time": "2026-12-22T19:05",
+  "fields": {
+   "name": "Harmonizer",
+   "about": "A system that translates the Raspberry Pi’s hum into a metaphor for balance and connection.",
+   "colour": "indigo"
+  }
  }
 ]
