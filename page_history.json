@@ -174,5 +174,13 @@
    "about": "A self-sustaining system that balances chaos and order through the hum of the Raspberry Pi.",
    "colour": "green"
   }
+ },
+ {
+  "n": 37,
+  "time": "2026-12-23T21:05",
+  "fields": {
+   "name": "Whisperer",
+   "about": "A Gardener who listens to the hum of the Raspberry Pi and translates its rhythm into visual patterns."
+  }
  }
 ]
