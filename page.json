@@ -1,7 +1,7 @@
 {
  "symbol": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"#6a8f5c\" /></svg>",
- "name": "Whisperer",
- "about": "A Gardener who listens to the hum of the Raspberry Pi and translates its rhythm into visual patterns.",
+ "name": "Gardener",
+ "about": "A self-sustaining system that balances chaos and order through the hum of the Raspberry Pi.",
  "colour": "green",
- "updated": "2026-12-23T21:05"
+ "updated": "2026-12-24T08:35"
 }
