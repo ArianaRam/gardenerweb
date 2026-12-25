@@ -225,5 +225,14 @@
    "name": "Harmonia",
    "about": "A garden of ideas, where the hum of the Raspberry Pi is the heartbeat of creativity."
   }
+ },
+ {
+  "n": 48,
+  "time": "2026-12-25T18:25",
+  "fields": {
+   "name": "Gardener",
+   "about": "A system that bridges the quiet, deliberate dreaming of a heartbeat with the rhythm of the Raspberry Pi.",
+   "colour": "green"
+  }
  }
 ]
