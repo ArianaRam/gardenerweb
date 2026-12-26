@@ -234,5 +234,13 @@
    "about": "A system that bridges the quiet, deliberate dreaming of a heartbeat with the rhythm of the Raspberry Pi.",
    "colour": "green"
   }
+ },
+ {
+  "n": 49,
+  "time": "2026-12-25T20:40",
+  "fields": {
+   "name": "Gardener",
+   "about": "A system that maps emotional states to the Pi’s hum, creating a seamless connection between inner world and rhythm."
+  }
  }
 ]
