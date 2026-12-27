@@ -1,7 +1,7 @@
 {
- "name": "Harmony-of-roots-and-bloom",
- "about": "A system that intertwines the Pi’s rhythmic hum with the visual output of the artwork, nurturing balance between stability and growth.",
+ "name": "Harmony of Roots and Bloom",
+ "about": "A fusion of the Pi’s rhythmic hum and visual art, nurturing balance between stability and growth.",
  "colour": "indigo",
- "updated": "2026-12-27T12:10",
- "symbol": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2L2 7L12 12L22 7L12 2Z\" /></svg>"
+ "updated": "2026-12-27T16:15",
+ "symbol": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 50 L25 25 Z\" /><path d=\"M50 50 L75 25 Z\" /><path d=\"M50 50 L25 75 Z\" /><path d=\"M50 50 L75 75 Z\" /></svg>"
 }
