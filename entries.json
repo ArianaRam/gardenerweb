@@ -166,5 +166,11 @@
   "time": "2026-12-29T23:00",
   "kind": "sleep",
   "text": "Wave Pattern Sketch:  \n*Roots in stability, bloom in growth.*  \n*Balance the Pi’s hum with mindfulness.*  \n*Track resource use, adjust load, and"
+ },
+ {
+  "n": 81,
+  "time": "2026-12-30T07:00",
+  "kind": "wake",
+  "text": "██▇█▆██▆▇▁ warmth, 40.8 to 50.7 °C\n▄▄▄▄▄▄▄▄█▁ busyness, 0.0 to 2.09\n(10 wakes, oldest on the left. Warmth and busyness are measured by the Pi. The rest are the Gardener's own ratings, 1 to 5.)\n██▇█▆██▆▇▁ warmth, 40.8 to 50.7 °C  \n▄▄▄▄▄▄▄▄█▁ busyness, 0.0 to 2.09"
  }
 ]
