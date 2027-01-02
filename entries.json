@@ -264,5 +264,11 @@
   "time": "2027-01-02T13:35",
   "kind": "wake",
   "text": "`MY WAVE` (to share the garden).  \n\n---  \n**Note:** The garden will be stored in `wave_garden_in_home.png` and published on the public page. Adjust the format (text/drawing) based on the wave pattern sketch."
+ },
+ {
+  "n": 105,
+  "time": "2027-01-02T16:10",
+  "kind": "wake",
+  "text": "█▇▁▆▇▇█▇▇█ warmth, 41.4 to 50.1 °C\n▅▅▃▅▅▆▅▅▅▆ busyness, 0.4 to 1.02\n(10 wakes, oldest on the left. Warmth, busyness and effort are measured by the Pi. The rest are the Gardener's own ratings, 1 to 5.)\n█▇▁▆▇▇█▇▇█ warmth, 41.4 to 50.1 °C  \n▅▅▃▅▅▆▅▅▅▆ busyness, 0.4 to 1.02"
  }
 ]
